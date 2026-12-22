@@ -1,1 +1,11 @@
-{"version": "0.1.0", "url": "https://voiceframestudio.github.io/#download", "notes": "First beta release"}
+{
+  "version": "0.1.1",
+  "notes": "Speech model download now shows progress and resumes. Fixes Export with video clips.",
+  "url": "https://voiceframestudio.github.io/#download",
+  "patch": {
+    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.1/VoiceFrameStudio-app-0.1.1.zip",
+    "sha256": "6dff14764125428bc9bd376daa3800f213130729d21ae33d183148869fe57345",
+    "base": "1",
+    "size": 172091
+  }
+}
