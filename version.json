@@ -1,11 +1,11 @@
 {
-  "version": "0.1.1",
-  "notes": "Speech model download now shows progress and resumes. Fixes Export with video clips.",
+  "version": "0.1.2",
+  "notes": "Only the images you select are used now (not the whole folder). Dropdown lists are easy to read.",
   "url": "https://voiceframestudio.github.io/#download",
   "patch": {
-    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.1/VoiceFrameStudio-app-0.1.1.zip",
-    "sha256": "6dff14764125428bc9bd376daa3800f213130729d21ae33d183148869fe57345",
+    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.2/VoiceFrameStudio-app-0.1.2.zip",
+    "sha256": "a42122e3ddff57f766f2be1c7dce7a3d46762993b2e15ae151f6f74cb0c8670c",
     "base": "1",
-    "size": 172091
+    "size": 173133
   }
 }
