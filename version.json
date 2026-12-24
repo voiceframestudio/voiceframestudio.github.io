@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
-  "notes": "Only the images you select are used now (not the whole folder). Dropdown lists are easy to read.",
+  "version": "0.1.4",
+  "notes": "Pictures can draw themselves (pencil sketch, hand + marker, colour paint-in). Write text on any picture in Urdu, English or Hindi, with green/red +/- badges. Timing from file names or a CSV sheet. Urdu captions fixed.",
   "url": "https://voiceframestudio.github.io/#download",
   "patch": {
-    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.2/VoiceFrameStudio-app-0.1.2.zip",
-    "sha256": "a42122e3ddff57f766f2be1c7dce7a3d46762993b2e15ae151f6f74cb0c8670c",
+    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.4/VoiceFrameStudio-app-0.1.4.zip",
+    "sha256": "59f77c227c2ab4c66216e02b15e21c439efd4a6af1a04746cd0e1c4adf500ffc",
     "base": "1",
-    "size": 173133
+    "size": 190111
   }
 }
