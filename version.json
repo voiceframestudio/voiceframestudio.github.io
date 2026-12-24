@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "notes": "Add pictures again without losing the old ones (you see them all on screen). Picture picker shows only pictures, voice picker only audio. Much faster export and voice analysis. No extra .json file next to your video.",
+  "version": "0.1.6",
+  "notes": "New: 'Paste your script' button. Captions then use your exact words and spelling (the AI only finds the timing). More accurate Urdu listening. Also from 0.1.5: pictures stay when you add more, faster export.",
   "url": "https://voiceframestudio.github.io/#download",
   "patch": {
-    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.5/VoiceFrameStudio-app-0.1.5.zip",
-    "sha256": "ec388a074c9bd8522af9d833319b6136fecc31e42366d62728a2a872d49ce286",
+    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.6/VoiceFrameStudio-app-0.1.6.zip",
+    "sha256": "0b05324a559e1e06626da7911444e3b75bdaebb7e6ffd1967ea1088674678f2b",
     "base": "1",
-    "size": 194157
+    "size": 197736
   }
 }
