@@ -1,11 +1,11 @@
 {
-  "version": "0.1.6",
-  "notes": "New: 'Paste your script' button. Captions then use your exact words and spelling (the AI only finds the timing). More accurate Urdu listening. Also from 0.1.5: pictures stay when you add more, faster export.",
+  "version": "0.1.7",
+  "notes": "Analyse voice starts fast: the speech model loads in the background when the app opens, with live progress while listening. 'Paste your script' button: captions use your exact words and spelling. More accurate Urdu listening.",
   "url": "https://voiceframestudio.github.io/#download",
   "patch": {
-    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.6/VoiceFrameStudio-app-0.1.6.zip",
-    "sha256": "0b05324a559e1e06626da7911444e3b75bdaebb7e6ffd1967ea1088674678f2b",
+    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.7/VoiceFrameStudio-app-0.1.7.zip",
+    "sha256": "24c8045f09692dba45d91fd133b7db9a0d01d99d1f990dffae2a4be21118333c",
     "base": "1",
-    "size": 197736
+    "size": 199672
   }
 }
