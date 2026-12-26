@@ -1,11 +1,11 @@
 {
-  "version": "0.1.7",
-  "notes": "Analyse voice starts fast: the speech model loads in the background when the app opens, with live progress while listening. 'Paste your script' button: captions use your exact words and spelling. More accurate Urdu listening.",
+  "version": "0.1.8",
+  "notes": "New animation: 'Write each part when spoken' - every line and box of a poster appears exactly when its words are spoken, with a pencil, camera follow and pencil sound. Captions: word highlight (yellow), plain, or no captions at all.",
   "url": "https://voiceframestudio.github.io/#download",
   "patch": {
-    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.7/VoiceFrameStudio-app-0.1.7.zip",
-    "sha256": "24c8045f09692dba45d91fd133b7db9a0d01d99d1f990dffae2a4be21118333c",
+    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.8/VoiceFrameStudio-app-0.1.8.zip",
+    "sha256": "d0c56d0ace373eb50cf8a600b448a170aa37cf20debcb5c25a8d297aec930630",
     "base": "1",
-    "size": 199672
+    "size": 211790
   }
 }
