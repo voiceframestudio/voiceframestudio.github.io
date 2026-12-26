@@ -1,11 +1,11 @@
 {
-  "version": "0.1.8",
-  "notes": "New animation: 'Write each part when spoken' - every line and box of a poster appears exactly when its words are spoken, with a pencil, camera follow and pencil sound. Captions: word highlight (yellow), plain, or no captions at all.",
+  "version": "0.1.9",
+  "notes": "Much faster 'Analyse voice'. New 'No text on video (no captions)' choice in the Language list. Also: 'Write each part when spoken' animation and yellow word captions.",
   "url": "https://voiceframestudio.github.io/#download",
   "patch": {
-    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.8/VoiceFrameStudio-app-0.1.8.zip",
-    "sha256": "d0c56d0ace373eb50cf8a600b448a170aa37cf20debcb5c25a8d297aec930630",
+    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.9/VoiceFrameStudio-app-0.1.9.zip",
+    "sha256": "7e24bfc9ea9a6b3597cae0c2aded760f7e1ab4ccc0534f1d5080e4eb479900da",
     "base": "1",
-    "size": 211790
+    "size": 212506
   }
 }
