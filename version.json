@@ -1,11 +1,11 @@
 {
-  "version": "0.1.9",
-  "notes": "Much faster 'Analyse voice'. New 'No text on video (no captions)' choice in the Language list. Also: 'Write each part when spoken' animation and yellow word captions.",
+  "version": "0.1.10",
+  "notes": "Analyse voice: the % now moves smoothly, with time left. Also: much faster listening, 'No text on video' option, 'Write each part when spoken' animation.",
   "url": "https://voiceframestudio.github.io/#download",
   "patch": {
-    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.9/VoiceFrameStudio-app-0.1.9.zip",
-    "sha256": "7e24bfc9ea9a6b3597cae0c2aded760f7e1ab4ccc0534f1d5080e4eb479900da",
+    "url": "https://github.com/voiceframestudio/voiceframestudio.github.io/releases/download/v0.1.10/VoiceFrameStudio-app-0.1.10.zip",
+    "sha256": "412ea97224de8990aa4a246537cf211c23d79708278e30f32890c28d42b6a5eb",
     "base": "1",
-    "size": 212506
+    "size": 213237
   }
 }
